@@ -1,0 +1,27 @@
+# Java / Maven
+backend/target/
+backend/uploads/
+*.jar
+*.war
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+pnpm-lock.yaml.bak
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# 系统与日志
+.DS_Store
+Thumbs.db
+*.log
+logs/
+
+# 本地环境
+.env.local
